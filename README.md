@@ -4,7 +4,7 @@ A full-stack web application to help the users to track the books they've read a
 
 # Features
 
- *Add book details such as title, author, genre, and status (Read/Unread).
+ *Add book details such as title, author, review, and status (Read/Reading/To-Read).
 
  *Display all books in a clean and organized list or grid view.
 
