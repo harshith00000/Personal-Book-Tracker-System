@@ -1,3 +1,7 @@
+# Personal Book Tracker System
+
+A full-stack web application to help the users to track the books they've read and currently reading, or plan to read.
+
 # Features
 
  *Add book details such as title, author, genre, and status (Read/Unread).
@@ -78,6 +82,9 @@ review TEXT
 Method	Endpoint	Description
 
 GET	/api/books	Get all books
+
 POST	/api/books	Add new books
+
 PUT	/api/books/:id	Update an books
+
 DELETE	/api/books/:id	Delete an books
