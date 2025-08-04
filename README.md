@@ -28,7 +28,7 @@ A full-stack web application to help the users to track the books they've read a
 
  -git clone https://github.com/harshith00000/Personal-Book-Tracker-System.git
 
- -cd Personal Book Tracker
+ -cd Personal Book Tracker System
 
 ## 2️.Create MySQL Database and Table
 
